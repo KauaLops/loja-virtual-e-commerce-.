@@ -1,0 +1,10 @@
+package Produtos.internacional;
+
+import Fabrica.Frete;
+
+public class FreteInternacional implements Frete {
+    @Override
+    public double calcularFrete(double pesoKg, String cepDestino) {
+        return 40.0 + (pesoKg * 5.0);
+    }
+}
